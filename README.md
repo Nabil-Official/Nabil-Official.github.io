@@ -1,37 +1,37 @@
 
-# Nabil Rahman — Terminal Portfolio
+<h1 align="center">
+  <br>
+  Nabil Rahman
+  <br>
+  <sub>Terminal Portfolio</sub>
+  <br>
+</h1>
 
-A terminal-inspired personal portfolio showcasing my interests, skills, and online presence in cybersecurity and technology.
+<h4 align="center">
+  Cybersecurity · Ethical Hacking · Web Development
+</h4>
 
-## 🌐 Live Website
+<p align="center">
+  <a href="https://nabil-official.github.io/">
+    <strong>🌐 Visit Live Portfolio</strong>
+  </a>
+</p>
 
-[**nabil-official.github.io**](https://nabil-official.github.io/)
-
----
+<hr>
 
 ## 📸 Portfolio Preview
 
 ### 🖥️ Desktop View
 
-<p align="center">
-  <img
-    src="screenshots/desktop.png"
-    alt="Nabil Rahman Terminal Portfolio - Desktop View"
-    width="100%"
-  >
-</p>
+![Desktop Portfolio](./screenshots/desktop.png)
+
+<hr>
 
 ### 📱 Android Mobile View
 
-<p align="center">
-  <img
-    src="screenshots/android.png"
-    alt="Nabil Rahman Terminal Portfolio - Android View"
-    width="280"
-  >
-</p>
+![Android Portfolio](./screenshots/android.png)
 
----
+<hr>
 
 ## 👨‍💻 About Me
 
@@ -47,14 +47,15 @@ I enjoy exploring web technologies, understanding system vulnerabilities, and de
 - Web Development
 - Programming
 
----
+<hr>
 
 ## 📧 Contact
 
 **Email:** nabilrahman462@gmail.com
 
----
+<hr>
 
 ## 📄 License
 
-See the [LICENSE](LICENSE) file for details.
+See the [LICENSE](./LICENSE) file for details.
+

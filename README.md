@@ -5,7 +5,7 @@ A terminal-inspired personal portfolio showcasing my interests, skills, and onli
 
 ## 🌐 Live Website
 
-**[nabil-official.github.io](https://nabil-official.github.io/)**
+[**nabil-official.github.io**](https://nabil-official.github.io/)
 
 ---
 
@@ -14,13 +14,21 @@ A terminal-inspired personal portfolio showcasing my interests, skills, and onli
 ### 🖥️ Desktop View
 
 <p align="center">
-  <img src="screenshots/desktop.png" alt="Nabil Rahman Portfolio - Desktop View" width="100%">
+  <img
+    src="screenshots/desktop.png"
+    alt="Nabil Rahman Terminal Portfolio - Desktop View"
+    width="100%"
+  >
 </p>
 
 ### 📱 Android Mobile View
 
 <p align="center">
-  <img src="screenshots/android.png" alt="Nabil Rahman Portfolio - Android View" width="320">
+  <img
+    src="screenshots/android.png"
+    alt="Nabil Rahman Terminal Portfolio - Android View"
+    width="280"
+  >
 </p>
 
 ---
@@ -39,10 +47,7 @@ I enjoy exploring web technologies, understanding system vulnerabilities, and de
 - Web Development
 - Programming
 
-## 🔗 Find Me Online
-
-- **GitHub:** [Nabil-Official](https://github.com/Nabil-Official)
-- **Blog:** [NabilTechVerse](https://nabiltechverse.blogspot.com/)
+---
 
 ## 📧 Contact
 
